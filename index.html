@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudyNest is a student learning resource platform with courses, study guides, videos and audio to help you learn better.">
+  <title>StudyNest | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER + NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" id="top">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">
+          <strong>StudyNest</strong>
+          <small>Learn. Practise. Grow.</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#media">Media Library</a></li>
+          <li><a href="#tips">Study Tips</a></li>
+          <li><a href="#announcements">News</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Free resources for every student</p>
+        <h1>Everything you need to study smarter, in one place.</h1>
+        <p>StudyNest brings together courses, study guides, tutorials, videos and audio so you can learn at your own pace on any device.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">Browse courses</a>
+          <a class="btn btn-ghost" href="#media">Watch &amp; listen</a>
+        </div>
+        <ul class="stats">
+          <li><strong>120+</strong> study guides</li>
+          <li><strong>45</strong> video lessons</li>
+          <li><strong>8,000</strong> learners</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="images/hero-study.svg" alt="Illustration of a laptop showing code next to a colourful stack of textbooks">
+        <figcaption>Learn from anywhere: laptop, tablet or phone.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== PAGE LAYOUT: MAIN + SIDEBAR (CSS Grid) ===== -->
+  <div class="page-layout">
+
+    <main id="main">
+
+      <!-- COURSES -->
+      <section class="section" id="courses" aria-labelledby="courses-title">
+        <div class="section-head">
+          <h2 id="courses-title">Popular Courses</h2>
+          <p>Short, practical courses designed by teachers and senior students.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/course-web.svg" alt="Code editor window showing HTML header and nav tags">
+            <div class="card-body">
+              <span class="tag tag-blue">Web Development</span>
+              <h3>HTML &amp; CSS Foundations</h3>
+              <p>Build responsive pages with semantic HTML, Flexbox and Grid.</p>
+              <p class="meta">6 modules &middot; Beginner</p>
+              <a class="card-link" href="#resources">View syllabus &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-data.svg" alt="Bar chart with one highlighted orange bar">
+            <div class="card-body">
+              <span class="tag tag-teal">Data</span>
+              <h3>Data Literacy Basics</h3>
+              <p>Read charts, clean small datasets and present your findings.</p>
+              <p class="meta">5 modules &middot; Beginner</p>
+              <a class="card-link" href="#resources">View syllabus &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-design.svg" alt="Three overlapping coloured circles and a paintbrush">
+            <div class="card-body">
+              <span class="tag tag-pink">Design</span>
+              <h3>Colour &amp; Layout Principles</h3>
+              <p>Learn contrast, spacing and typography for clean interfaces.</p>
+              <p class="meta">4 modules &middot; Intermediate</p>
+              <a class="card-link" href="#resources">View syllabus &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-writing.svg" alt="A sheet of lined paper with a pencil beside it">
+            <div class="card-body">
+              <span class="tag tag-purple">Communication</span>
+              <h3>Academic Writing Skills</h3>
+              <p>Plan essays, cite sources properly and edit with confidence.</p>
+              <p class="meta">5 modules &middot; All levels</p>
+              <a class="card-link" href="#resources">View syllabus &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- RESOURCES -->
+      <section class="section" id="resources" aria-labelledby="resources-title">
+        <div class="section-head">
+          <h2 id="resources-title">Study Resources</h2>
+          <p>Downloadable guides and helpful links, grouped by type.</p>
+        </div>
+
+        <div class="resource-grid">
+          <article class="resource featured">
+            <h3>Exam Preparation Pack</h3>
+            <p>Our most-used resource. A complete revision toolkit covering planning, memory techniques and past-paper practice.</p>
+            <ul class="check-list">
+              <li>4-week revision planner</li>
+              <li>Active recall flashcard templates</li>
+              <li>Past paper marking checklist</li>
+              <li>Stress and sleep guide</li>
+            </ul>
+            <a class="btn btn-primary" href="#resources">Download pack</a>
+          </article>
+
+          <article class="resource">
+            <h3>Cheat Sheets</h3>
+            <ul>
+              <li><a href="#resources">CSS Flexbox quick reference</a></li>
+              <li><a href="#resources">CSS Grid quick reference</a></li>
+              <li><a href="#resources">HTML semantic elements</a></li>
+            </ul>
+          </article>
+
+          <article class="resource">
+            <h3>Reading Lists</h3>
+            <ol>
+              <li><a href="#resources">Learning how to learn</a></li>
+              <li><a href="#resources">Writing a strong thesis</a></li>
+              <li><a href="#resources">Critical thinking essentials</a></li>
+            </ol>
+          </article>
+
+          <article class="resource">
+            <h3>Useful Links</h3>
+            <ul>
+              <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+              <li><a href="https://www.w3.org/" target="_blank" rel="noopener">W3C Standards</a></li>
+              <li><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Khan Academy</a></li>
+            </ul>
+          </article>
+
+          <figure class="resource wide-figure">
+            <img src="images/library.svg" alt="Illustrated library shelves filled with colourful books">
+            <figcaption>The StudyNest reading room: over 500 titles available to borrow through the digital library.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- MEDIA -->
+      <section class="section" id="media" aria-labelledby="media-title">
+        <div class="section-head">
+          <h2 id="media-title">Media Library</h2>
+          <p>Prefer watching or listening? Try these short lessons.</p>
+        </div>
+
+        <div class="media-row">
+          <figure class="media-item">
+            <video controls preload="metadata" poster="images/video-poster.jpg">
+              <source src="media/pomodoro-technique.mp4" type="video/mp4">
+              Your browser does not support the video element.
+            </video>
+            <figcaption><strong>Video:</strong> The Pomodoro Technique in 15 seconds.</figcaption>
+          </figure>
+
+          <div class="media-item audio-card">
+            <h3>Focus Music</h3>
+            <p>A calm, lyric-free soundscape to help you concentrate while reading or writing.</p>
+            <audio controls preload="none">
+              <source src="media/focus-music.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <p class="meta">Duration: 0:45 &middot; Loops best on repeat</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STUDY TIPS -->
+      <section class="section" id="tips" aria-labelledby="tips-title">
+        <div class="section-head">
+          <h2 id="tips-title">Study Tips</h2>
+          <p>Small habits that make a big difference.</p>
+        </div>
+
+        <div class="tips">
+          <article class="tip">
+            <h3>1. Plan your week</h3>
+            <p>Write down deadlines and split big tasks into small daily goals.</p>
+          </article>
+          <article class="tip">
+            <h3>2. Test yourself</h3>
+            <p>Use flashcards and practice questions instead of only re-reading notes.</p>
+          </article>
+          <article class="tip">
+            <h3>3. Space it out</h3>
+            <p>Review topics over several days; short sessions beat last-minute cramming.</p>
+          </article>
+          <article class="tip">
+            <h3>4. Rest well</h3>
+            <p>Sleep, water and short breaks help your brain store what you learn.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ANNOUNCEMENTS -->
+      <section class="section" id="announcements" aria-labelledby="news-title">
+        <div class="section-head">
+          <h2 id="news-title">Announcements</h2>
+        </div>
+        <article class="news">
+          <time datetime="2026-12-01">1 Dec 2026</time>
+          <div>
+            <h3>New: Data Literacy Basics now open</h3>
+            <p>Enrolment is open for our newest course. Spaces are limited to 200 learners per intake.</p>
+          </div>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-10">10 Dec 2026</time>
+          <div>
+            <h3>Live revision workshop</h3>
+            <p>Join senior tutors for a free online session on exam techniques.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar" aria-label="Secondary information">
+      <section class="widget">
+        <h2>Upcoming Deadlines</h2>
+        <ul class="deadline-list">
+          <li><span>HTML &amp; CSS Quiz</span><time datetime="2026-12-08">8 Dec</time></li>
+          <li><span>Essay draft due</span><time datetime="2026-12-12">12 Dec</time></li>
+          <li><span>Data project</span><time datetime="2026-12-18">18 Dec</time></li>
+        </ul>
+      </section>
+
+      <section class="widget">
+        <h2>Most Downloaded</h2>
+        <ol>
+          <li><a href="#resources">Exam Preparation Pack</a></li>
+          <li><a href="#resources">Flexbox cheat sheet</a></li>
+          <li><a href="#resources">Essay structure template</a></li>
+          <li><a href="#resources">Time management planner</a></li>
+        </ol>
+      </section>
+
+      <section class="widget widget-accent">
+        <h2>Need help?</h2>
+        <p>Our tutors reply within 24 hours on weekdays.</p>
+        <a class="btn btn-light" href="#footer">Contact support</a>
+      </section>
+    </aside>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h2>StudyNest</h2>
+        <p>A student learning resource platform built for the Week 1 workshop using HTML and CSS only.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#media">Media Library</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#tips">Study Tips</a></li>
+          <li><a href="#announcements">News</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          help@studynest.example<br>
+          Kathmandu, Nepal
+        </address>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 StudyNest. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
